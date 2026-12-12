@@ -121,7 +121,13 @@
               </p>
               <button type="button" data-action="open-changelog" title="ดูประวัติเวอร์ชั่นไฟล์"
                 class="shrink-0 text-[10px] px-1.5 py-0.5 rounded-md bg-obsidian-800/80 border border-obsidian-700 text-[#A79EC0] hover:text-gold-300 hover:border-gold-500/50 font-mono transition cursor-pointer">
-                v1.3
+                v1.3.1
+              </button>
+              <button id="refreshAppBtn" type="button" data-action="refresh-app" title="รีเฟรชอัปเดตเวอร์ชันล่าสุด (ข้อมูลติ๊กถูกไม่หาย)" aria-label="รีเฟรชหน้าเว็บ"
+                class="shrink-0 inline-flex items-center justify-center px-1.5 py-0.5 rounded-md bg-obsidian-800/80 border border-obsidian-700 text-[#A79EC0] hover:text-gold-300 hover:border-gold-500/50 active:scale-95 transition cursor-pointer">
+                <svg id="refreshAppIcon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                </svg>
               </button>
             </div>
           </div>
@@ -228,7 +234,7 @@
         <button type="button" data-action="open-changelog"
           class="inline-flex items-center gap-1 text-[#A79EC0]/80 hover:text-gold-300 transition cursor-pointer font-mono"
           title="ดูประวัติเวอร์ชั่นและชื่อไฟล์">
-          <span>v1.3</span>
+          <span>v1.3.1</span>
           <span class="text-[10px] opacity-70">• ประวัติ</span>
         </button>
         <div class="flex items-center gap-1">
@@ -294,10 +300,10 @@
       <div class="px-5 py-4 bg-obsidian-950/95 border-b border-obsidian-700 flex items-center justify-between gap-3">
         <div>
           <div class="flex items-center gap-2">
-            <span class="text-xs px-2 py-0.5 rounded-full bg-gold-500/20 border border-gold-500/50 text-gold-300 font-mono font-semibold">v1.3 (Unified Pool Standard)</span>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-gold-500/20 border border-gold-500/50 text-gold-300 font-mono font-semibold">v1.3.1 (Quick Refresh)</span>
             <h3 class="font-display font-bold text-base text-white">ประวัติเวอร์ชั่น &amp; ข้อมูลไฟล์</h3>
           </div>
-          <p class="text-[11px] text-[#A79EC0] mt-1 font-mono select-all">index.html (GitHub Pages • v1.3 — 6 Weapons Unified)</p>
+          <p class="text-[11px] text-[#A79EC0] mt-1 font-mono select-all">index.html (GitHub Pages • v1.3.1 — 6 Weapons Unified)</p>
         </div>
         <button type="button" data-action="close-changelog"
           class="px-2.5 py-1.5 rounded-lg text-[#A79EC0] hover:text-white hover:bg-obsidian-800 transition cursor-pointer text-sm">✕</button>
@@ -305,7 +311,17 @@
       <div class="p-5 max-h-[65vh] overflow-y-auto space-y-4 text-xs sm:text-sm">
         <div class="bg-obsidian-800/80 border border-gold-500/35 rounded-xl p-4 space-y-2">
           <div class="flex items-center justify-between gap-2">
-            <span class="font-display font-bold text-gold-300">v1.3 — Unified 6-Weapon Pool Standard (100% Lossless)</span>
+            <span class="font-display font-bold text-gold-300">v1.3.1 — Fullscreen Quick Refresh Button (Cache-Busting)</span>
+            <span class="text-[11px] text-[#A79EC0] font-mono">12 ธ.ค. 2026</span>
+          </div>
+          <ul class="list-disc pl-5 space-y-1 text-[#D6D0E6] leading-relaxed">
+            <li><strong class="text-white">เพิ่มปุ่มรีเฟรชเล็กๆ (↻) ข้างป้ายเวอร์ชันบนหัวเว็บ:</strong> ออกแบบมาสำหรับโหมดเต็มจอ (Add to Home Screen บน iPhone / iPad / Android) ให้กดดึงไฟล์ล่าสุดจาก GitHub Pages ได้ทันทีโดยไม่ต้องปัดปิดแอป</li>
+            <li><strong class="text-white">บังคับล้างแคชแบบปลอดภัย (<code class="text-emerald-300">?_r=timestamp</code>):</strong> ใช้ <code class="text-amber-200">location.replace</code> เพื่อบังคับโหลด <code class="text-gold-300">index.html</code> ใหม่โดยยังอยู่ในโหมดเต็มจอและ <strong class="text-emerald-300">ไม่ลบข้อมูลเช็กลิสต์ใน localStorage</strong> พร้อมล้างพารามิเตอร์ออกจาก URL อัตโนมัติหลังโหลดเสร็จ</li>
+          </ul>
+        </div>
+        <div class="bg-obsidian-800/55 border border-obsidian-700 rounded-xl p-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-display font-semibold text-[#F2EFFA]">v1.3 — Unified 6-Weapon Pool Standard (100% Lossless)</span>
             <span class="text-[11px] text-[#A79EC0] font-mono">12 ธ.ค. 2026</span>
           </div>
           <ul class="list-disc pl-5 space-y-1 text-[#D6D0E6] leading-relaxed">
@@ -674,6 +690,24 @@
         toastTimer = setTimeout(() => {
           el.classList.add('opacity-0', 'translate-y-3');
         }, 2000);
+      }
+
+      function refreshApp() {
+        saveStorage();
+        const icon = document.getElementById('refreshAppIcon');
+        if (icon) icon.classList.add('animate-spin');
+        showToast('🔄 กำลังดึงเวอร์ชันล่าสุด...');
+        setTimeout(() => {
+          try {
+            if (window.location && (window.location.protocol === 'http:' || window.location.protocol === 'https:')) {
+              const url = new URL(window.location.href);
+              url.searchParams.set('_r', String(Date.now()));
+              window.location.replace(url.toString());
+              return;
+            }
+          } catch (e) {}
+          window.location.reload();
+        }, 150);
       }
 
       // -----------------------------------------------------------------------
@@ -1352,6 +1386,15 @@
         initialized = true;
 
         try {
+          try {
+            if (window.location && window.history && typeof window.history.replaceState === 'function' && (window.location.protocol === 'http:' || window.location.protocol === 'https:')) {
+              const cleanUrl = new URL(window.location.href);
+              if (cleanUrl.searchParams.has('_r')) {
+                cleanUrl.searchParams.delete('_r');
+                window.history.replaceState(null, '', cleanUrl.toString());
+              }
+            }
+          } catch (e) {}
           loadStorage();
           const fl = getFilteredList();
           if (fl.length > 0 && !fl.some(i => i.id === state.activeId)) {
@@ -1394,7 +1437,8 @@
             } else if (action === 'close-changelog') {
               const modal = document.getElementById('versionModal');
               if (modal) { modal.classList.add('hidden'); modal.classList.remove('flex'); }
-
+            } else if (action === 'refresh-app') {
+              refreshApp();
             } else if (action === 'scroll-top') {
               try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, 0); }
             }
