@@ -84,19 +84,19 @@
 
   // All 14 MHW: Iceborne weapons (zero hardcoded availability — 100% plug-and-play!)
   const WEAPON_LIST = [
-    { id: 'SA',     file: 'sa',     icon: '⚔️', name: 'Switch Axe',     short: 'SA',     label: 'Switch Axe (SA)',     th: 'ขวานแปลงร่าง' },
-    { id: 'CB',     file: 'cb',     icon: '🛡️', name: 'Charge Blade',   short: 'CB',     label: 'Charge Blade (CB)',   th: 'ดาบโล่ชาร์จ' },
-    { id: 'IG',     file: 'ig',     icon: '🦟', name: 'Insect Glaive',  short: 'IG',     label: 'Insect Glaive (IG)',  th: 'พลองแมลง' },
-    { id: 'HBG',    file: 'hbg',    icon: '🔫', name: 'Heavy Bowgun',   short: 'HBG',    label: 'Heavy Bowgun (HBG)',  th: 'ปืนหนัก' },
-    { id: 'GL',     file: 'gl',     icon: '💥', name: 'Gunlance',       short: 'GL',     label: 'Gunlance (GL)',       th: 'หอกปืน' },
-    { id: 'DB',     file: 'db',     icon: '🗡️', name: 'Dual Blades',    short: 'DB',     label: 'Dual Blades (DB)',    th: 'ดาบคู่' },
     { id: 'GS',     file: 'gs',     icon: '🪓', name: 'Great Sword',    short: 'GS',     label: 'Great Sword (GS)',    th: 'ดาบใหญ่' },
     { id: 'LS',     file: 'ls',     icon: '🌙', name: 'Long Sword',     short: 'LS',     label: 'Long Sword (LS)',     th: 'ดาบยาว' },
     { id: 'SnS',    file: 'sns',    icon: '🔰', name: 'Sword & Shield', short: 'SnS',    label: 'Sword & Shield (SnS)', th: 'ดาบโล่' },
+    { id: 'DB',     file: 'db',     icon: '🗡️', name: 'Dual Blades',    short: 'DB',     label: 'Dual Blades (DB)',    th: 'ดาบคู่' },
     { id: 'Hammer', file: 'hammer', icon: '🔨', name: 'Hammer',         short: 'Hammer', label: 'Hammer',              th: 'ค้อน' },
     { id: 'HH',     file: 'hh',     icon: '🎺', name: 'Hunting Horn',   short: 'HH',     label: 'Hunting Horn (HH)',   th: 'ขลุ่ยค้อน' },
     { id: 'Lance',  file: 'lance',  icon: '🔱', name: 'Lance',          short: 'Lance',  label: 'Lance',               th: 'หอกโล่' },
+    { id: 'GL',     file: 'gl',     icon: '💥', name: 'Gunlance',       short: 'GL',     label: 'Gunlance (GL)',       th: 'หอกปืน' },
+    { id: 'SA',     file: 'sa',     icon: '⚔️', name: 'Switch Axe',     short: 'SA',     label: 'Switch Axe (SA)',     th: 'ขวานแปลงร่าง' },
+    { id: 'CB',     file: 'cb',     icon: '🛡️', name: 'Charge Blade',   short: 'CB',     label: 'Charge Blade (CB)',   th: 'ดาบโล่ชาร์จ' },
+    { id: 'IG',     file: 'ig',     icon: '🦟', name: 'Insect Glaive',  short: 'IG',     label: 'Insect Glaive (IG)',  th: 'พลองแมลง' },
     { id: 'LBG',    file: 'lbg',    icon: '🎯', name: 'Light Bowgun',   short: 'LBG',    label: 'Light Bowgun (LBG)',  th: 'ปืนเบา' },
+    { id: 'HBG',    file: 'hbg',    icon: '🔫', name: 'Heavy Bowgun',   short: 'HBG',    label: 'Heavy Bowgun (HBG)',  th: 'ปืนหนัก' },
     { id: 'Bow',    file: 'bow',    icon: '🏹', name: 'Bow',            short: 'Bow',    label: 'Bow',                 th: 'ธนู' }
   ];
 
